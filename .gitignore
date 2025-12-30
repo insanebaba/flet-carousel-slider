@@ -1,4 +1,2 @@
 .venv/
 .augment/
-build/
-**/*.egg-info/
